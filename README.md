@@ -101,9 +101,6 @@ The geometry loads from the repo. The energy attributes come from the hosted end
 - 3D City Database and Importer/Exporter: [3DCityDB](https://www.3dcitydb.org/).
 - Thesis supervision: M.Sc. Khaoula Khanna, Technical University of Munich.
 
-## License
-
-[TODO: state this repository's license. The viewer code derived from the 3DCityDB Web Map Client stays under Apache 2.0.]
 
 ## Author
 
